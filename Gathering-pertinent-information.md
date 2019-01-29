@@ -1,0 +1,1 @@
+## 1.2. Gathering Pertinent Information 
