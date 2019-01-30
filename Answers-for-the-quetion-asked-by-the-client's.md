@@ -9,6 +9,6 @@
 |7.   |Yes, I want a bot to be user friendly.                 |
 |8.   |I want to operate the machine automatically.           |
 |9.   |I want inbuilt battery in the machine.                 |
-|10.  |Yes, I want lees power consuming musical bot.          |
+|10.  |Yes, I want less power consuming musical bot.          |
 |11.  |The maximum durability should be atleast 3 to 4 years.  |
 
