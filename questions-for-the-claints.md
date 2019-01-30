@@ -7,5 +7,6 @@
 |5|What should be the size of the bot?|
 |6|What other feature should be include?|
 |7|Do you want a bot user friendly?|
-|8|Do you want to operate manually or automatic? |
-|9||
+|8|Do you want to inverter battery?|
+|9|Do you want to less power consuming musical bot?|
+|10|What should be maximum durability of product?|
