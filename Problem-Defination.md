@@ -37,3 +37,12 @@ Musical bots is a multi- and trans-disciplinary research area involving a wide r
 |9.  |Yes, I want less power consuming musical bot.          |
 |10.  |The maximum durability should be atleast 3 to 4 years.  |
 
+## 1.5 List of Objectives 
+|Sl.NO.|                  Objectives                           |
+|------|-------------------------------------------------------|
+|1.    | The bot to be user friendly.                          |
+|2.    | It Should inbuilt battery in the machine.                                |
+|3.    | It should less power consuming musical bot.       |
+
+
+
