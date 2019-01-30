@@ -6,6 +6,6 @@
 |4|Do you want the bot to play a specific tune?|
 |5|What should be the size of the bot?|
 |6|What other feature should be include?|
-|7|do you want a bot user friendly?|
-|8||
+|7|Do you want a bot user friendly?|
+|8|Do you want to operate manually or automatic? |
 |9||
