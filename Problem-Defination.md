@@ -47,4 +47,12 @@ Musical bots is a multi- and trans-disciplinary research area involving a wide r
 |3.    | It should less power consuming musical bot.       |
 
 
+## 1.6 Segregated Objectives 
+
+|category 1                   |category 2                |category 3  User friendly                   |
+|-----------------------------|--------------------------|-------------------------------|
+|                             |                          | 1. Easy to operate                              | 
+|                             |                          | 2. Portable                                       |     
+
+
 
