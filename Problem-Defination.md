@@ -7,6 +7,8 @@ Musical bots is a multi- and trans-disciplinary research area involving a wide r
 
 ![](https://i.ytimg.com/vi/bAdqazixuRY/maxresdefault.jpg)
 
+
+[Video](https://www.youtube.com/watch?v=bAdqazixuRY&feature=youtu.be)
 ## 1.3 Question asked to clients
 
 |Q.no|Questions                                                                              |
