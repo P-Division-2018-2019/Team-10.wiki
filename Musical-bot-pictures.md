@@ -1,1 +1,0 @@
-![](http://www.theoldrobots.com/images34/musicbot07.JPG)
