@@ -49,10 +49,20 @@ Musical bots is a multi- and trans-disciplinary research area involving a wide r
 
 ## 1.6 Segregated Objectives 
 
-|category 1                   |category 2                |category 3  User friendly                   |
+|category 1 Inbuilt battery                            |category 3  User friendly                   |
 |-----------------------------|--------------------------|-------------------------------|
-|                             |                          | 1. Easy to operate                              | 
-|                             |                          | 2. Portable                                       |    
+|  it should last even power supply is not there                                | 1. Easy to operate                              | 
+|                             |                 | 2. Portable                                       |   
+
+## 1.8 Pair-wise Comparison(PCC) 
+
+|Goals|User Friendly|It must play two types of tunes|Less power consuming|Score|
+|-----|-------------|-------------------------------|--------------------|-----|
+|User Friendly|  *   |            1                   |    1                |   2  | 
+|It must play two types of tunes|0 |     **| 1|1 |  
+|Less power consuming|0 |0 |       ***| 0|
+
+
 
 ## 1.9 Prioritized Objective List
 |SL.NO.|            Objective          |         
