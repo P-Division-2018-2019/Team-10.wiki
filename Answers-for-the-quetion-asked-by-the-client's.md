@@ -10,5 +10,5 @@
 |8.   |I want to operate the machine automatically.           |*|
 |9.   |I want inbuilt battery in the machine.                 |||*|
 |10.  |Yes, I want less power consuming musical bot.          |*|
-|11.  |The maximum durability should be at least 4 years.  ||*|
+|11.  |The maximum durability should be atleast 4 years.  ||*|
 
