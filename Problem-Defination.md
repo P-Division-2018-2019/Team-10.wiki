@@ -70,6 +70,17 @@ Musical bots is a multi- and trans-disciplinary research area involving a wide r
 |2.    |It must play two types of tunes|
 |3.    |Less power consuming           |
 
+## 1.10 List of Constraints
+
+|SI.No|Constraints|
+|-----|-----------|
+|1|The cost should be 4000/- |
+|2|The weight of the machine should be around 4Kg. |
+|3|The size of the bot should be around 3ft. |
+|4|The maximum durablity must be at least 4 years. |
+       
+
+
        
 
 
