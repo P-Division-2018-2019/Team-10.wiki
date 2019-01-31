@@ -85,17 +85,17 @@ Even if we eventually drop the robots in favor of virtual virtuosos, projects li
 
 |SI.No|Constraints|
 |-----|-----------|
-|1|The cost should be 4000/- |
+|1|The cost should be 2800/- |
 |2|The weight of the machine should be around 4Kg. |
-|3|The size of the bot should be around 3ft. |
-|4|The maximum durablity must be at least 4 years. |
+|3|The size of the bot should be around 3 X 2 feet. |
+|4|It should play tabla for 1 minute|
 
 ## 1.11 List of Function
 |SL NO|Functions|
 |-|-|
-|1|We want to play Tabla. |
-|2|We want the bot to play tabla in specfic tune. |
-|3|We want inbuilt battery in the machine. |
+|1|It should play more than one tune |
+|2|It should play tabla in specfic tune. |
+|3|It should provide an option to users to play the tabla accordingly. |
        
 ## 1.12 Problem Statement 
 Built a musical bot which consumes less power,and play atleast two tunes and it should be user friendly and minimum in size(3ft), inexpensive(Rs 4000), weight should not exceed 4kg.
