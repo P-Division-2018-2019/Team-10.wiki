@@ -78,6 +78,13 @@ Musical bots is a multi- and trans-disciplinary research area involving a wide r
 |2|The weight of the machine should be around 4Kg. |
 |3|The size of the bot should be around 3ft. |
 |4|The maximum durablity must be at least 4 years. |
+
+## 1.11 List of Function
+|SL NO|Functions|
+|-|-|
+|1|We want to play Tabla. |
+|2|We want the bot to play tabla in specfic tune. |
+|3|We want inbuilt battery in the machine. |
        
 
 
