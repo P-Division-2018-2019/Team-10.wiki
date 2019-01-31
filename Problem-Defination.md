@@ -66,12 +66,12 @@ Even if we eventually drop the robots in favor of virtual virtuosos, projects li
 
 ## 1.8 Pair-wise Comparison(PCC) 
 
-|Goals|User Friendly|It must play two types of tunes|Less power consuming|Score|
-|-----|-------------|-------------------------------|--------------------|-----|
-|User Friendly|  *   |            1                   |    1                |   2  | 
+|Goals|User Friendly|Cost effective|Less power consuming|Portable | score             |
+|-----|-------------|-------------------------------|--------------------|-----|--------------|
+|User Friendly|  *   |            1                   |    1                |   2  | | 
 |Cost effective|0 |     **| 1|1 |  
-|Less power consuming|0 |0 |       ***| 0|
-|Portable            |
+|Less power consuming|0 |0 |       ***| 0| |
+|Portable            |  | | |**** |  | |
 
 
 ## 1.9 Prioritized Objective List
