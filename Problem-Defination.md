@@ -89,7 +89,7 @@ Musical bots is a multi- and trans-disciplinary research area involving a wide r
 |3|We want inbuilt battery in the machine. |
        
 ## 1.12 Problem Statement 
-Built a musical bot which consumes less power,and play atleast two tunes and it should be user friendly and minimum in size(3ft),inexpensive(Rs 4000),weight should not exceed 4kg.
+Built a musical bot which consumes less power,and play atleast two tunes and it should be user friendly and minimum in size(3ft), inexpensive(Rs 4000), weight should not exceed 4kg.
 It should play Tabla in specific tune and consist of inbuilt battery.
 
        
