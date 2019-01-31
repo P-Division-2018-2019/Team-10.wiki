@@ -59,15 +59,10 @@ Even if we eventually drop the robots in favor of virtual virtuosos, projects li
 |Sl.NO.|                  Objectives                           |
 |------|-------------------------------------------------------|
 |1.    | The bot to be user friendly.                          |
-|2.    | It Should inbuilt battery in the machine.                                |
-|3.    | It should less power consuming musical bot.       |
-
-
-## 1.6 Segregated Objectives 
-
-|category 1 in built  battery                |category 2  User friendly                   |
-|--------------------------|-------------------------------|
-|          should last even power supply is not there                | 1. Easy to operate                              |  |                          | 2. Portable                                       |     
+|2.    | It Should be portable                                 |
+|3.    | It should consume less power.                         |
+|4.    | It should be cost effective                           |
+ 
 
 ## 1.8 Pair-wise Comparison(PCC) 
 
