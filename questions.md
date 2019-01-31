@@ -9,4 +9,4 @@
 |7|Do you want a bot user friendly?|
 |8|Do you want to inverter battery?|
 |9|Do you want to less power consuming musical bot?|
-|10|What should be maximum durability of product?|
+|10|What should be maximum durability of machine?|
