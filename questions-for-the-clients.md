@@ -13,5 +13,3 @@
 |11|How do you want to operate the machine? |
 |12|How do you want to change the tune? |
 |13|How long it should play for a single tune? |
-|14| |
-|15| |
