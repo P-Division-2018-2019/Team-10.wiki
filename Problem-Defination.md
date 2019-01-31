@@ -52,7 +52,16 @@ Musical bots is a multi- and trans-disciplinary research area involving a wide r
 |category 1                   |category 2                |category 3  User friendly                   |
 |-----------------------------|--------------------------|-------------------------------|
 |                             |                          | 1. Easy to operate                              | 
-|                             |                          | 2. Portable                                       |     
+|                             |                          | 2. Portable                                       |    
+
+## 1.9 Prioritized Objective List
+|SL.NO.|            Objective          |         
+|------|-------------------------------|
+|1.    |User friendly                  |
+|2.    |It must play two types of tunes|
+|3.    |Less power consuming           |
+
+       
 
 
 
