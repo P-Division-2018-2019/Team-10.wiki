@@ -9,7 +9,7 @@
 |7.   |Yes, I want a machine to be user friendly.                |
 |8.   |I want inbuilt battery in the machine.                    |
 |9.   |Yes, I want less power consuming musical bot.             |
-|10.  |The maximum durability should be at least 4 years.        |
-|11.  |We want to operate the machine with the help of bluetooth.|
-|12.  |We to change the tune with the help of buttons.           |
-|13.  |Machine should play 2-mins for single tune.
+|10.  |Yes,it is portable.       |
+|11.  |The machine should be operate using buttons.|
+|12.  |We to change the tune using some sensor.           |
+|13.  |Machine should play less than 2 minuts| 
