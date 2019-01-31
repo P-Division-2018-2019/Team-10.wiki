@@ -19,6 +19,10 @@ There are three main instruments in the EMMI stable: PAM or Poly-tangent Automat
 
 There are many artists exploring the robot-music interface, and each has their own niche. High-end professional humanoids like the trumpet and violin playing Toyota robots are seeking to not only replicate human-like performance, but also human-like appearance. Other musicians are exploring how remote controlled robots can extend one person’s expression across a host of instruments simultaneously, and still others look to see how automated systems can echo and expand upon their performances. EMMI seems to be about pushing the boundaries of what music we can make when we extend ourselves through robotic instruments. When I see PAM shredding, or MADI pounding a beat it would take humans on several instruments to replicate, I envision a new generation of robotic-acoustic devices whose very nature includes mechanical performers. Just as portable synthesizers changed the realm of what was possible in the 70s, these robot instruments could open up whole new fields of music in the 21st century.
 
+Assuming, of course, that musicians don’t get distracted by other technologies. We have virtual instruments, virtual singers, and even virtual composers. Not being a musician, I have no idea if robotic acoustics have enough allure to keep us simply from doing everything on a computer.
+
+Even if we eventually drop the robots in favor of virtual virtuosos, projects like EMMI are valuable reminders of how pervasive automation has become in our culture. Robots are everywhere, and they are moving from simply utilitarian to more creative roles. For now EMMI and its ilk still rely on humans for direction, but in the not too distant future they could easily expand to write and perform music on their own. Give it enough time and humans will be learning from artificial musicians, instead of controlling them. Who knows, maybe they’ll even show us they have soul.
+
 
 [Video](https://www.youtube.com/watch?v=bAdqazixuRY&feature=youtu.be)
 ## 1.3 Question asked to clients
