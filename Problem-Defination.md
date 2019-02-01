@@ -29,6 +29,8 @@ Assuming, of course, that musicians don’t get distracted by other technologies
 
 Even if we eventually drop the robots in favor of virtual virtuosos, projects like EMMI are valuable reminders of how pervasive automation has become in our culture. Robots are everywhere, and they are moving from simply utilitarian to more creative roles. For now EMMI and its ilk still rely on humans for direction, but in the not too distant future they could easily expand to write and perform music on their own. Give it enough time and humans will be learning from artificial musicians, instead of controlling them. Who knows, maybe they’ll even show us they have soul.
 
+![](https://user-images.githubusercontent.com/46952254/52107812-d884ce00-261d-11e9-9bd4-eac3338ac68f.PNG)
+
 
 [Video](https://www.youtube.com/watch?v=bAdqazixuRY&feature=youtu.be)
 ## 1.3 Question asked to clients
