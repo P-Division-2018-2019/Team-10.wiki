@@ -105,9 +105,8 @@ Even if we eventually drop the robots in favor of virtual virtuosos, projects li
 |2|It should play tabla in specfic tune. |
 |3|It should provide an option to users to play the tabla accordingly. |
        
-## 1.12 Problem Statement 
-Built a musical bot which consumes less power,and play atleast two tunes and it should be user friendly and minimum in size(3ft), inexpensive(Rs 4000), weight should not exceed 4kg.
-It should play Tabla in specific tune and consist of inbuilt battery.
+## 1.12 Problem Statement 1.1 
+Design a machine that aims to play alternative tunes by using tabla which is user friendly,portable and cost effective.
 
        
 
