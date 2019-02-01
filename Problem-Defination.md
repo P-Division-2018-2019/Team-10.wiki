@@ -103,7 +103,7 @@ Even if we eventually drop the robots in favor of virtual virtuosos, projects li
 |-----|-----------|
 |1|The cost should be 2800/- |
 |2|The weight of the machine should be around 4Kg. |
-|3|The size of the bot should be around 3 X 2 feet. |
+|3|The size of the bot should be around 2 X 3 X 2 feet. |
 |4|It should play tabla for 1 minute|
 
 ## 1.11 List of Function
@@ -113,9 +113,10 @@ Even if we eventually drop the robots in favor of virtual virtuosos, projects li
 |2|It should play tabla in specfic tune. |
 |3|It should provide an option to users to play the tabla accordingly. |
        
-## 1.12 Problem Statement 1.1 
-Design a machine that aims to play alternative tunes by using tabla which is user friendly,portable and cost effective.
-
+## 1.12 Problem Statement 
+Design a machine that aims to play tabla(1X3X2ft).The machine should consume less power and it should be user friendly,portable and cost about 2800/-.The machine should be smaller in size(2X3X2) and weight about 4kg.
+The machine should be play 2 tunes and each tune play for minute according to the tune specified by the user.
+The machine should be work on ac supply.
        
 
 
