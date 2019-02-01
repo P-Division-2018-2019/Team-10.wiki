@@ -39,6 +39,10 @@ Even if we eventually drop the robots in favor of virtual virtuosos, projects li
 |8|Do you want to inbuilt battery?|
 |9|Do you want to less power consuming musical bot?|
 |10|What should be maximum durability of product?|
+|11|How do you want to operate the machine? |
+|12|How do you want to change the tune? |
+|13|How long it should play for a single tune? |
+
 
 ## 1.4 Requirements Analysis
 
