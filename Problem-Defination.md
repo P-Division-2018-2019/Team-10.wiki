@@ -84,9 +84,10 @@ Even if we eventually drop the robots in favor of virtual virtuosos, projects li
 ## 1.9 Prioritized Objective List
 |SL.NO.|            Objective          |         
 |------|-------------------------------|
-|1.    |User friendly                  |
-|2.    |It must play two types of tunes|
-|3.    |Less power consuming           |
+|1.    | Less power consuming                     |
+|2.    |Portable |
+|3.    |  User friendly     |
+|4.    |Cost effective      |
 
 ## 1.10 List of Constraints
 
