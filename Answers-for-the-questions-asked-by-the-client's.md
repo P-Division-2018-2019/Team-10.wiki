@@ -11,5 +11,5 @@
 |9.   |Yes, I want less power consuming musical bot.             |
 |10.  |Yes,it is portable.       |
 |11.  |The machine should be operate using buttons.|
-|12.  |We to change the tune using some sensor.           |
+|12.  |It changes the tune automatically.           |
 |13.  |Machine should play less than 2 minuts| 
