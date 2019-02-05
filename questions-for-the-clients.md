@@ -9,7 +9,7 @@
 |7|Do you want a bot user friendly?|
 |8|Do you want to inbuilt battery?|
 |9|Do you want to less power consuming musical bot?|
-|10|What should be maximum durability of product?|
+|10|Do you want portable the product?|
 |11|How do you want to operate the machine? |
 |12|How do you want to change the tune? |
 |13|How long it should play for a single tune? |
