@@ -3,4 +3,5 @@
 |-----|--------|---------|
 |1|AC supply|  music    |
 |2|Selection of tunes|playlist  |
+
 2.3
