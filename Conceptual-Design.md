@@ -2,5 +2,5 @@
 |sl no|inputs  | outputs |
 |-----|--------|---------|
 |1|AC supply|  music    |
-|2|Selection of tunes|music  |
+|2|Selection of tunes|playlist  |
 2.3
