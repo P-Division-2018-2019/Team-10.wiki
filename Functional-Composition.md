@@ -1,1 +1,1 @@
-[https://github.com/P-Division-2018-2019/Team-10/issues/2#issuecomment-462814219](image)
+![](https://github.com/P-Division-2018-2019/Team-10/issues/3#issue-409370972)
