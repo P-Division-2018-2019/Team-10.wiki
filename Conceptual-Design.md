@@ -1,3 +1,6 @@
+# 2.1 Problem Statement
+Design a machine that aims to play tabla(1X3X2ft).The machine should consume less power and it should be user friendly,portable and cost about 2800/-.The machine should be smaller in size(2X3X2) and weight about 4kg. The machine should be play 2 tunes and each tune play for minute according to the tune specified by the user. The machine should be work on ac supply.
+
 # 2.2 List the inputs outputs of the system and represent black box model
 |sl no|inputs  | outputs |
 |-----|--------|---------|
