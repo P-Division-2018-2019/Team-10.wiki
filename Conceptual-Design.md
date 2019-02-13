@@ -15,6 +15,12 @@
 |2. Movement of mallets |
 |3. Stopping of tune |
 
+![](https://user-images.githubusercontent.com/46952254/52697366-512d4800-2f97-11e9-82d6-91fa1eff41de.PNG)
+
+#2.3.2 Glass box representation
+
+![](https://user-images.githubusercontent.com/46952254/52697382-5a1e1980-2f97-11e9-84d3-527b0806004b.PNG)  
+
 # 2.4 Complete the morphological chart by exploring the other alternative means of achieving the functions.
 
 |   Function       |Mean 1|Mean 2|Mean 3|Mean 4|
