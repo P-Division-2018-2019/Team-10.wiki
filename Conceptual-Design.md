@@ -4,7 +4,7 @@
 |1|AC supply|  music    |
 |2|Selection of tunes|  |
 
-# 2.3.2 Glass box representation  
+# 2.3.2 Black box representation  
 
 ![](https://user-images.githubusercontent.com/46952254/52696458-1aeec900-2f95-11e9-8e95-c14112f013d0.PNG)
 
