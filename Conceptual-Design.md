@@ -17,7 +17,7 @@
 
 ![](https://user-images.githubusercontent.com/46952254/52697366-512d4800-2f97-11e9-82d6-91fa1eff41de.PNG)
 
-#2.3.2 Glass box representation
+# 2.3.2 Glass box representation
 
 ![](https://user-images.githubusercontent.com/46952254/52697382-5a1e1980-2f97-11e9-84d3-527b0806004b.PNG)  
 
