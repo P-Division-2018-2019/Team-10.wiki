@@ -22,10 +22,13 @@
 |3.    |  User friendly     |
 |4.    |Cost effective      |
 
-# Assign weightage  for stated objectives 
+## Assign weightage  for stated objectives 
 |SL.NO.|            Objective          | weightage |        
 |------|-------------------------------|-----------|
 |1.    | Less power consuming          |9|
 |2.    |Portable |8|
 |3.    |  User friendly     |5|
 |4.    |Cost effective      |3|
+
+## PUGH chart 
+
