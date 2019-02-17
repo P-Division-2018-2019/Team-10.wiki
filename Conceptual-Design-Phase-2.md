@@ -13,3 +13,19 @@
 # **Design 4**
 
 ![](https://user-images.githubusercontent.com/46952254/52911840-768bc000-32cf-11e9-972d-6931370134e2.jpg)
+
+##  Prioritized Objective List
+|SL.NO.|            Objective          |         
+|------|-------------------------------|
+|1.    | Less power consuming                     |
+|2.    |Portable |
+|3.    |  User friendly     |
+|4.    |Cost effective      |
+
+# Assign weightage  for stated objectives 
+|SL.NO.|            Objective          | weightage |        
+|------|-------------------------------|-----------|
+|1.    | Less power consuming          |9|
+|2.    |Portable |8|
+|3.    |  User friendly     |5|
+|4.    |Cost effective      |3|
