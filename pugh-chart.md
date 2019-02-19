@@ -2,7 +2,7 @@
 |-----------|----------|--------------|--------------|--------------|--------------|
 |Less power consuming|9|++|Datum|+|+|
 |Ease of use|8|+|Datum|+|+|
-|User of standard parts|5|0|Datum|--|+|
+|Use of standard parts|5|0|Datum|--|+|
 |Cost effective|3|+|Datum|-|+|
 |+Score||29|0|17|25|
 |-Score||0|0|-13|0|
