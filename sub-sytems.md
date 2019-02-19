@@ -20,7 +20,17 @@ The energy interaction between sub system1,sub system 2 and sub system 3 takes p
 |Spatial Interaction          |               |            *     |
 
 # Explanation:
-The energy interaction between sub system 1 and sub system 2 takes place becouse movement of mallets requieres energy and it also takes place between sub system 2 and sub system 3 because energy is required to stop the movement.The data interaction takes place between sub system 1 and sub system 2 becouse the user gives input at that time mallet will start moving and it also takes place bertween sub system 3 and sub system 2 because when user gives stop command the mallets stop moving
+The energy interaction between sub system 1 and sub system 2 takes place because movement of mallets requires energy and it also takes place between sub system 2 and sub system 3 because energy is required to stop the movement. The data interaction takes place between sub system 1 and sub system 2 because the user gives input at that time mallet will start moving and it also takes place between sub system 3 and sub system 2 because when user gives stop command the mallets stop moving
+
+# Sub System 3
+
+|                  |Sub System 1|SUb System 2|
+|------------------|------------|------------|
+|Energy Interaction  |  *   |     * |    
+| Data Interaction |    * |      |    
+|Material Interaction  |     |   *   |    
+|Spatical Interaction  |     |      | 
+
 
 
 
