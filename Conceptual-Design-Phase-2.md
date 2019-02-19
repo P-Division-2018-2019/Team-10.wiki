@@ -24,4 +24,13 @@
 |4.    |Cost effective      |3|
 
 ## PUGH chart 
+|Objectives |weightage| design 1|design 2| design 3| design 4|
+|-----------|---------|---------|--------|---------|---------|
+|Less power consuming  |9|++|datum|+|+|
+|Easy to use|8|+|datum|+|+|
+|use of standed parts|5|0|datum|--|+|
+|cost|3|+|datum|-|+|
+|+ score|  |29|0|17|25|
+|-score|  |0|0|-13|0|
+|total|  |29|0|4|25|
 
