@@ -32,7 +32,7 @@ The energy interaction between sub system 1 and sub system 2 takes place because
 |Spatial Interaction  |     |      | 
 
 # Explanation:
-The energy interaction between sub system 3 and sub system 1 takes place because energy is required to stop the movement of mallets and it also takes place between sub system 3 ansd sub system 2 becouse energy is required to stop movement of ballets data interaction between sub system 3 and sub system 1 because when user gives input as stop at that time movement of mallets stop The meterial interaction between sub system 3 and sub system 2 because mallets stop moving.
+The energy interaction between sub system 3 and sub system 1 takes place because energy is required to stop the movement of mallets and it also takes place between sub system 3 ansd sub system 2 becouse energy is required to stop movement of mallets data interaction between sub system 3 and sub system 1 because when user gives input as stop at that time movement of mallets stop The meterial interaction between sub system 3 and sub system 2 became mallets stop moving.
 
 
 
