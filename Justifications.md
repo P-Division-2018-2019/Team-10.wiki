@@ -8,11 +8,11 @@
 |2|Ease of use||Datum|
 ||Use of standard parts||Datum|
 ||Cost||Datum|
-||Less power consuming|+|||
-|3|Ease of use|+|||
-||Use of standard parts|--|||
-||Cost|-|||
-||Less power consuming|+|||
-|4|Ease of use|+|||
-||Use of standard parts|+|||
-||Cost|+|||
+||Less power consuming|+|Because here only one motor is used .Hence it consumes less power|
+|3|Ease of use|+|It can be easily used because it has wheels to stand ,so it can be moved easily|
+||Use of standard parts|--|Here the standard parts are not used compared to datum|
+||Cost|-|here some iron metal elements are used|
+||Less power consuming|+||
+|4|Ease of use|+|It can be used easily because machine is joined to instrument.And there are wheels to instrument|
+||Use of standard parts|+|here some standard parts are used compared to datum|
+||Cost|+|It costs less because parts used are cheap and best|
