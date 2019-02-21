@@ -99,6 +99,9 @@ The energy interaction between sub system 1 and sub system 2 takes place because
 # Explanation:
 The energy interaction between sub system 3 and sub system 1 takes place because energy is required to stop the movement of mallets and it also takes place between sub system 3 and sub system 2 because energy is required to stop movement of mallets data interaction between sub system 3 and sub system 1 because when user gives input as stop at that time movement of mallets stop The material interaction between sub system 3 and sub system 2 because stop the movement of mallets.
 
+## Component Hierarchy
+
+![](https://user-images.githubusercontent.com/46952254/53155410-02109400-35e3-11e9-8d43-74e1b5a6b150.PNG)
 
 
 
