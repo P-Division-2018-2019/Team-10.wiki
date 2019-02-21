@@ -34,7 +34,7 @@
 |-score|  |0|0|-13|0|
 |total|  |29|0|4|25|
 
-## # Justification
+## Justification
 
 |design idea no|objective|score given|justification|
 |--------------|---------|-----------|-------------|
@@ -57,3 +57,6 @@
 
 ## Selected Design
 ![](https://user-images.githubusercontent.com/46952254/52911785-c8801600-32ce-11e9-93b8-9133e95ef28a.jpg)
+
+## Clustering of sub function and functions into sub system in glass box 
+![](https://user-images.githubusercontent.com/46952254/53153173-a263ba00-35dd-11e9-91c6-5b30e4949527.PNG)
