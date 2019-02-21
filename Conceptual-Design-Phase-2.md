@@ -61,7 +61,7 @@
 ## Clustering of sub function and functions into sub system in glass box 
 ![](https://user-images.githubusercontent.com/46952254/53153173-a263ba00-35dd-11e9-91c6-5b30e4949527.PNG)
 
-## System interaction details table gr
+## System interaction details table 
 
 # Sub System 1 
 
