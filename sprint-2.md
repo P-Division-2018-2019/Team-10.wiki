@@ -6,3 +6,12 @@
 2.Relay
 3.DC motors
 4.Bread board
+## Interaction details
+|           |Sub System 1|Sub System 2|
+|-----------|------------|------------|
+| Energy Interaction| | |
+|Data Interaction||*|
+|Meterial Interaction|||
+|Spatial Interaction|*|*|
+
+
