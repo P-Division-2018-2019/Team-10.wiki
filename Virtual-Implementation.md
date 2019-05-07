@@ -30,7 +30,10 @@
 |12 |M6 Bolt  |Metal  | 50mm | 2 |  |
 |13 |M3 Bolt  |Metal  | 10mm | 2 |  |
 |14 |M2 Bolt  |Metal  | 20mm | 2 |  |
-sprint 1
+
+
+
+# sprint 1
 # SUBSYSTEM 1:FRAME
 ![](https://user-images.githubusercontent.com/46929830/57300675-f2d6b800-70f4-11e9-8903-99dc229a8840.jpg)
 Fabrication plan:
