@@ -11,5 +11,7 @@
 |8 |DC geared motor | - |9V  | 2 |-  |
 |9 |nylon pipe  |  |8mm  |2  |  |
 |10 | Micro Controller |Arduino mega  |  AT2560| 1 |-  |
-|11 |  |  |  |  |  |
-|12 |  |  |  |  |  |
+|11 |U clamp   |metal  |2inch  |2  |  |
+|12 |M6 Bolt  |Metal  | 50mm | 2 |  |
+|13 |M3 Bolt  |Metal  | 10mm | 2 |  |
+|14 |M2 Bolt  |Metal  | 20mm | 2 |  |
